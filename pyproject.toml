@@ -1,0 +1,15 @@
+[project]
+name = "hide-end-seek"
+version = "0.1.0"
+description = "Open source information display tool that cannot be recorded"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pyqt5>=5.15.11",
+    "pyqt5-qt5 <=5.15.2",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.18.0",
+]
