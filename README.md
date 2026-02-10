@@ -10,3 +10,8 @@ uv run python main.py
 ```bash
 uv run pyinstaller -Fw -i blank.ico main.py
 ```
+
+## 快捷键
+`Home`按键可快速隐藏窗口，即使窗口不在焦点状态
+
+`Ctrl`+`Alt`+`S`按键可重新显示窗口
